@@ -357,7 +357,7 @@ If you find Code Writer useful, please consider:
 
 <p align="center">
 
-**Developed with  by Gowtham M**
+**Developed with  by **
 
 📱 Code Writer – Android Mobile Code Editor
 
