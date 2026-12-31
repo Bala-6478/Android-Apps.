@@ -340,11 +340,11 @@ If you find Code Writer useful, please consider:
 
 ## 👨‍💻 Developer Information
 
-**Developed by **
+**Developed by BALAVIGNESH A**
 
 | Details | Information |
 |---|---|
-| Developer |  |
+| Developer |BALAVIGNESH A  |
 | Project | Code Writer |
 | Category | Android Application Development |
 | Platform | Android |
@@ -357,7 +357,7 @@ If you find Code Writer useful, please consider:
 
 <p align="center">
 
-**Developed with  by **
+**Developed with  by BALAVIGNESH A**
 
 📱 Code Writer – Android Mobile Code Editor
 
