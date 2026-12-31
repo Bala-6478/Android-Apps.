@@ -340,11 +340,11 @@ If you find Code Writer useful, please consider:
 
 ## 👨‍💻 Developer Information
 
-**Developed by Gowtham M**
+**Developed by **
 
 | Details | Information |
 |---|---|
-| Developer | Gowtham M |
+| Developer |  |
 | Project | Code Writer |
 | Category | Android Application Development |
 | Platform | Android |
